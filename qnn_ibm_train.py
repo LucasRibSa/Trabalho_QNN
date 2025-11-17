@@ -17,7 +17,7 @@ from sklearn.metrics import accuracy_score
 service = QiskitRuntimeService()
 backend = service.backend("ibm_marrakesh")  
 
-# ✅ Estimator direto no backend (modo compatível com plano gratuito)
+# ✅ Estimator direto no backend 
 estimator = EstimatorV2(backend)
 
 # 2️⃣ Gera um dataset de exemplo
